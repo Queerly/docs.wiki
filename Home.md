@@ -12,10 +12,12 @@ Our main goals are:
 
 These are our guiding values on the dev side of the project:
 
-✨ collaboration, 
+✨ non-hierarchy and collaboration,
 
-✨ empathy, 
+✨ empathy and mutual support, 
 
-✨ transparency. 
+✨ transparency and open-communication, and
+
+✨ sustainable, long-term, joyful activism.
 
 Please be kind and meet others with warmth.
